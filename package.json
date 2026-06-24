@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "playwright": "^1.61.1"
+  },
+  "name": "jones-automation---exercise",
+  "version": "1.0.0",
+  "main": "Exercise.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node Exercise.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
